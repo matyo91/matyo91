@@ -14,11 +14,11 @@ Type this command `make generate-gif` to generate [assets/github.gif](assets/git
 ## :memo: Blog
 
 <!-- BLOG-POST-LIST:START -->
+- [⭐ Darkwood Daily — Waking the Right Stream](https://blog.darkwood.com/article/darkwood-daily-waking-the-right-stream)
+- [🤖 Darkwood Watch - 2026-11-29](https://blog.darkwood.com/article/darkwood-watch-2026-11-29)
+- [📈 Darkwood Investment Watch - 2026-11-28](https://blog.darkwood.com/article/darkwood-investment-watch-2026-11-28)
+- [💫 Hacker News Creator - Group chat where your AI talks behind your back](https://blog.darkwood.com/article/hacker-news-creator-group-chat-where-your-ai-talks-behind-your-back)
 - [🤖 Darkwood Watch - 2026-11-28](https://blog.darkwood.com/article/darkwood-watch-2026-11-28)
-- [⭐ Darkwood Daily — Closing the Loop](https://blog.darkwood.com/article/darkwood-daily-closing-the-loop)
-- [💫 GitHub Creator - roadrunner-server: roadrunner v3.2.0](https://blog.darkwood.com/article/github-creator-roadrunner-server-roadrunner-v3-2-0)
-- [⭐ Darkwood Daily — Exchanging Fragments](https://blog.darkwood.com/article/darkwood-daily-exchanging-fragments)
-- [🤖 Darkwood Watch - 2026-11-27](https://blog.darkwood.com/article/darkwood-watch-2026-11-27)
 <!-- BLOG-POST-LIST:END -->
 
 ## :link: Links
