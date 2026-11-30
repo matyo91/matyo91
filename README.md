@@ -14,11 +14,11 @@ Type this command `make generate-gif` to generate [assets/github.gif](assets/git
 ## :memo: Blog
 
 <!-- BLOG-POST-LIST:START -->
-- [⭐ Darkwood Daily — Waking the Right Stream](https://blog.darkwood.com/article/darkwood-daily-waking-the-right-stream)
-- [🤖 Darkwood Watch - 2026-11-29](https://blog.darkwood.com/article/darkwood-watch-2026-11-29)
-- [📈 Darkwood Investment Watch - 2026-11-28](https://blog.darkwood.com/article/darkwood-investment-watch-2026-11-28)
-- [💫 Hacker News Creator - Group chat where your AI talks behind your back](https://blog.darkwood.com/article/hacker-news-creator-group-chat-where-your-ai-talks-behind-your-back)
-- [🤖 Darkwood Watch - 2026-11-28](https://blog.darkwood.com/article/darkwood-watch-2026-11-28)
+- [🤖 Darkwood Watch - 2026-11-30](https://blog.darkwood.com/article/darkwood-watch-2026-11-30)
+- [⭐ Darkwood Daily — A Workspace for Each Test](https://blog.darkwood.com/article/darkwood-daily-a-workspace-for-each-test)
+- [🎧 DJ Matyo Selection - 2026-11-29](https://blog.darkwood.com/article/dj-matyo-selection-2026-11-29)
+- [🔄 Flow &amp; Uniflow Watch - 2026-11-29](https://blog.darkwood.com/article/flow-uniflow-watch-2026-11-29)
+- [🎨 Darkwood Weekly Creations #2026-48 — Exploring time, creativity and automation](https://blog.darkwood.com/article/darkwood-weekly-creations-2026-48-exploring-time-creativity-and-automation)
 <!-- BLOG-POST-LIST:END -->
 
 ## :link: Links
