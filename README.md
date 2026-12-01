@@ -14,11 +14,11 @@ Type this command `make generate-gif` to generate [assets/github.gif](assets/git
 ## :memo: Blog
 
 <!-- BLOG-POST-LIST:START -->
-- [🤖 Darkwood Watch - 2026-11-30](https://blog.darkwood.com/article/darkwood-watch-2026-11-30)
-- [⭐ Darkwood Daily — A Workspace for Each Test](https://blog.darkwood.com/article/darkwood-daily-a-workspace-for-each-test)
-- [🎧 DJ Matyo Selection - 2026-11-29](https://blog.darkwood.com/article/dj-matyo-selection-2026-11-29)
-- [🔄 Flow &amp; Uniflow Watch - 2026-11-29](https://blog.darkwood.com/article/flow-uniflow-watch-2026-11-29)
-- [🎨 Darkwood Weekly Creations #2026-48 — Exploring time, creativity and automation](https://blog.darkwood.com/article/darkwood-weekly-creations-2026-48-exploring-time-creativity-and-automation)
+- [🦆 Learning to fight: what the ring changes](https://blog.darkwood.com/article/learning-to-fight-what-the-ring-changes)
+- [💫 Hacker News Creator - No WiFi on British Airways today: SSL certificate expired](https://blog.darkwood.com/article/hacker-news-creator-no-wifi-on-british-airways-today-ssl-certificate-expired)
+- [💫 arXiv Creator - cs.AI: SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection](https://blog.darkwood.com/article/arxiv-creator-cs-ai-selfguard-self-supervised-deviation-modeling-for-multi-modal-jailbreak-detection)
+- [🤖 Darkwood Watch - 2026-12-01](https://blog.darkwood.com/article/darkwood-watch-2026-12-01)
+- [⭐ Darkwood Daily — Keeping the Right Frames](https://blog.darkwood.com/article/darkwood-daily-keeping-the-right-frames)
 <!-- BLOG-POST-LIST:END -->
 
 ## :link: Links
