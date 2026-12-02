@@ -14,11 +14,11 @@ Type this command `make generate-gif` to generate [assets/github.gif](assets/git
 ## :memo: Blog
 
 <!-- BLOG-POST-LIST:START -->
-- [🦆 Learning to fight: what the ring changes](https://blog.darkwood.com/article/learning-to-fight-what-the-ring-changes)
-- [💫 Hacker News Creator - No WiFi on British Airways today: SSL certificate expired](https://blog.darkwood.com/article/hacker-news-creator-no-wifi-on-british-airways-today-ssl-certificate-expired)
-- [💫 arXiv Creator - cs.AI: SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection](https://blog.darkwood.com/article/arxiv-creator-cs-ai-selfguard-self-supervised-deviation-modeling-for-multi-modal-jailbreak-detection)
-- [🤖 Darkwood Watch - 2026-12-01](https://blog.darkwood.com/article/darkwood-watch-2026-12-01)
-- [⭐ Darkwood Daily — Keeping the Right Frames](https://blog.darkwood.com/article/darkwood-daily-keeping-the-right-frames)
+- [🎄 Darkwood Daily #01 — Finding Order in Chaos](https://blog.darkwood.com/article/darkwood-daily-01-finding-order-in-chaos)
+- [💫 Michael Caine dies at 93](https://blog.darkwood.com/article/hacker-news-creator-michael-caine-has-died)
+- [🤖 Darkwood Watch - 2026-12-02](https://blog.darkwood.com/article/darkwood-watch-2026-12-02)
+- [⭐ Darkwood Daily — One Clock, Two Instants](https://blog.darkwood.com/article/darkwood-daily-one-clock-two-instants)
+- [📈 Darkwood Investment Watch - 2026-12-01](https://blog.darkwood.com/article/darkwood-investment-watch-2026-12-01)
 <!-- BLOG-POST-LIST:END -->
 
 ## :link: Links
