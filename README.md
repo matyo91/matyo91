@@ -14,11 +14,11 @@ Type this command `make generate-gif` to generate [assets/github.gif](assets/git
 ## :memo: Blog
 
 <!-- BLOG-POST-LIST:START -->
-- [🎄 Darkwood Daily #01 — Finding Order in Chaos](https://blog.darkwood.com/article/darkwood-daily-01-finding-order-in-chaos)
-- [💫 Michael Caine dies at 93](https://blog.darkwood.com/article/hacker-news-creator-michael-caine-has-died)
-- [🤖 Darkwood Watch - 2026-12-02](https://blog.darkwood.com/article/darkwood-watch-2026-12-02)
-- [⭐ Darkwood Daily — One Clock, Two Instants](https://blog.darkwood.com/article/darkwood-daily-one-clock-two-instants)
-- [📈 Darkwood Investment Watch - 2026-12-01](https://blog.darkwood.com/article/darkwood-investment-watch-2026-12-01)
+- [📈 Darkwood Investment Watch - 2026-12-03](https://blog.darkwood.com/article/darkwood-investment-watch-2026-12-03)
+- [💫 From Bluesky: Jour #1 sur 100](https://blog.darkwood.com/article/from-bluesky-jour-1-sur-100)
+- [💫 From Hacker News: Anthropic and OpenAI should release their secret internal models](https://blog.darkwood.com/article/from-hacker-news-anthropic-and-openai-should-release-their-secret-internal-models)
+- [💫 From arXiv: Free energy of single-layer neural networks: General bounds beyond convexity and an exact Gaussian-mixture formula](https://blog.darkwood.com/article/from-arxiv-free-energy-of-single-layer-neural-networks-general-bounds-beyond-convexity-and-an-exact-gaussian-mixture-formula)
+- [💫 Spotted on GitHub: containerd/containerd: containerd 2.3.8](https://blog.darkwood.com/article/spotted-on-github-containerd-containerd-containerd-2-3-8)
 <!-- BLOG-POST-LIST:END -->
 
 ## :link: Links
