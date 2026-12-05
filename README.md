@@ -14,11 +14,11 @@ Type this command `make generate-gif` to generate [assets/github.gif](assets/git
 ## :memo: Blog
 
 <!-- BLOG-POST-LIST:START -->
-- [📈 Darkwood Investment Watch - 2026-12-03](https://blog.darkwood.com/article/darkwood-investment-watch-2026-12-03)
-- [💫 From Bluesky: Jour #1 sur 100](https://blog.darkwood.com/article/from-bluesky-jour-1-sur-100)
-- [💫 From Hacker News: Anthropic and OpenAI should release their secret internal models](https://blog.darkwood.com/article/from-hacker-news-anthropic-and-openai-should-release-their-secret-internal-models)
-- [💫 From arXiv: Free energy of single-layer neural networks: General bounds beyond convexity and an exact Gaussian-mixture formula](https://blog.darkwood.com/article/from-arxiv-free-energy-of-single-layer-neural-networks-general-bounds-beyond-convexity-and-an-exact-gaussian-mixture-formula)
-- [💫 Spotted on GitHub: containerd/containerd: containerd 2.3.8](https://blog.darkwood.com/article/spotted-on-github-containerd-containerd-containerd-2-3-8)
+- [🤖 Darkwood Watch - 2026-12-05](https://blog.darkwood.com/article/darkwood-watch-2026-12-05)
+- [⭐ Darkwood Daily — In the Shade of the Canopy](https://blog.darkwood.com/article/darkwood-daily-in-the-shade-of-the-canopy)
+- [💫 From Hacker News: I quit big tech to build with AI](https://blog.darkwood.com/article/from-hacker-news-i-quit-big-tech-to-build-with-ai)
+- [💫 From arXiv: DexNDF: Object-Aware Geometric Dexterous Hand Priors](https://blog.darkwood.com/article/from-arxiv-dexndf-object-aware-geometric-dexterous-hand-priors)
+- [🎄 Darkwood Daily #04 — When Order Changes the Outcome](https://blog.darkwood.com/article/darkwood-daily-04-when-order-changes-the-outcome)
 <!-- BLOG-POST-LIST:END -->
 
 ## :link: Links
