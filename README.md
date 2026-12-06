@@ -14,11 +14,11 @@ Type this command `make generate-gif` to generate [assets/github.gif](assets/git
 ## :memo: Blog
 
 <!-- BLOG-POST-LIST:START -->
-- [🤖 Darkwood Watch - 2026-12-05](https://blog.darkwood.com/article/darkwood-watch-2026-12-05)
-- [⭐ Darkwood Daily — In the Shade of the Canopy](https://blog.darkwood.com/article/darkwood-daily-in-the-shade-of-the-canopy)
-- [💫 From Hacker News: I quit big tech to build with AI](https://blog.darkwood.com/article/from-hacker-news-i-quit-big-tech-to-build-with-ai)
-- [💫 From arXiv: DexNDF: Object-Aware Geometric Dexterous Hand Priors](https://blog.darkwood.com/article/from-arxiv-dexndf-object-aware-geometric-dexterous-hand-priors)
-- [🎄 Darkwood Daily #04 — When Order Changes the Outcome](https://blog.darkwood.com/article/darkwood-daily-04-when-order-changes-the-outcome)
+- [🤖 Darkwood Watch - 2026-12-06](https://blog.darkwood.com/article/darkwood-watch-2026-12-06)
+- [⭐ Darkwood Daily — Keep the Rest in Queue](https://blog.darkwood.com/article/darkwood-daily-keep-the-rest-in-queue)
+- [🎄 Darkwood Adventofcode #05 — Many Paths, One State](https://blog.darkwood.com/article/darkwood-adventofcode-05-many-paths-one-state)
+- [💫 From Bluesky: Fragments: Huang&#39;s Pyrrhic victory, deep dive in using agents, dangers of decoherence, what happens when the AI bubble b...](https://blog.darkwood.com/article/from-bluesky-fragments-huang-s-pyrrhic-victory-deep-dive-in-using-agents-dangers-of-decoherence-what-happens-when-the-ai-bubble-b)
+- [📈 Darkwood Investment Watch - 2026-10-31](https://blog.darkwood.com/article/darkwood-investment-watch-2026-10-31)
 <!-- BLOG-POST-LIST:END -->
 
 ## :link: Links
