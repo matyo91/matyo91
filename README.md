@@ -14,11 +14,11 @@ Type this command `make generate-gif` to generate [assets/github.gif](assets/git
 ## :memo: Blog
 
 <!-- BLOG-POST-LIST:START -->
-- [🤖 Darkwood Watch - 2026-12-06](https://blog.darkwood.com/article/darkwood-watch-2026-12-06)
-- [⭐ Darkwood Daily — Keep the Rest in Queue](https://blog.darkwood.com/article/darkwood-daily-keep-the-rest-in-queue)
-- [🎄 Darkwood Adventofcode #05 — Many Paths, One State](https://blog.darkwood.com/article/darkwood-adventofcode-05-many-paths-one-state)
-- [💫 From Bluesky: Fragments: Huang&#39;s Pyrrhic victory, deep dive in using agents, dangers of decoherence, what happens when the AI bubble b...](https://blog.darkwood.com/article/from-bluesky-fragments-huang-s-pyrrhic-victory-deep-dive-in-using-agents-dangers-of-decoherence-what-happens-when-the-ai-bubble-b)
-- [📈 Darkwood Investment Watch - 2026-10-31](https://blog.darkwood.com/article/darkwood-investment-watch-2026-10-31)
+- [🤖 Darkwood Watch - 2026-12-07](https://blog.darkwood.com/article/darkwood-watch-2026-12-07)
+- [⭐ Darkwood Daily — The Reading That Drifts](https://blog.darkwood.com/article/darkwood-daily-the-reading-that-drifts)
+- [🎧 DJ Matyo Selection - 2026-12-06](https://blog.darkwood.com/article/dj-matyo-selection-2026-12-06)
+- [🚀 Darkwood Weekly #49 — Physical AI, Game Jams and the Evolution of Darkwood](https://blog.darkwood.com/article/darkwood-weekly-49-physical-ai-game-jams-and-the-evolution-of-darkwood)
+- [💫 From Hacker News: Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://blog.darkwood.com/article/from-hacker-news-joint-statement-from-anthropic-and-openai-on-recent-advances-in-cryptography)
 <!-- BLOG-POST-LIST:END -->
 
 ## :link: Links
