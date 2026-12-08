@@ -14,11 +14,11 @@ Type this command `make generate-gif` to generate [assets/github.gif](assets/git
 ## :memo: Blog
 
 <!-- BLOG-POST-LIST:START -->
-- [🤖 Darkwood Watch - 2026-12-07](https://blog.darkwood.com/article/darkwood-watch-2026-12-07)
-- [⭐ Darkwood Daily — The Reading That Drifts](https://blog.darkwood.com/article/darkwood-daily-the-reading-that-drifts)
-- [🎧 DJ Matyo Selection - 2026-12-06](https://blog.darkwood.com/article/dj-matyo-selection-2026-12-06)
-- [🚀 Darkwood Weekly #49 — Physical AI, Game Jams and the Evolution of Darkwood](https://blog.darkwood.com/article/darkwood-weekly-49-physical-ai-game-jams-and-the-evolution-of-darkwood)
-- [💫 From Hacker News: Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://blog.darkwood.com/article/from-hacker-news-joint-statement-from-anthropic-and-openai-on-recent-advances-in-cryptography)
+- [💫 Spotted on GitHub: rectorphp/rector: Released Rector 2.9.4](https://blog.darkwood.com/article/spotted-on-github-rectorphp-rector-released-rector-2-9-4)
+- [Knotwild — The Next Adventure: Creating an Independent Adventure with Godot and AI](https://blog.darkwood.com/article/knotwild-the-next-adventure-creating-an-independent-adventure-with-godot-and-ai)
+- [🤖 Darkwood Watch - 2026-12-08](https://blog.darkwood.com/article/darkwood-watch-2026-12-08)
+- [⭐ Darkwood Daily — When the Numbers Add Up](https://blog.darkwood.com/article/darkwood-daily-when-the-numbers-add-up)
+- [📈 Darkwood Investment Watch - 2026-12-07](https://blog.darkwood.com/article/darkwood-investment-watch-2026-12-07)
 <!-- BLOG-POST-LIST:END -->
 
 ## :link: Links
