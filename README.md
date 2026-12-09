@@ -14,11 +14,11 @@ Type this command `make generate-gif` to generate [assets/github.gif](assets/git
 ## :memo: Blog
 
 <!-- BLOG-POST-LIST:START -->
-- [💫 Spotted on GitHub: rectorphp/rector: Released Rector 2.9.4](https://blog.darkwood.com/article/spotted-on-github-rectorphp-rector-released-rector-2-9-4)
-- [Knotwild — The Next Adventure: Creating an Independent Adventure with Godot and AI](https://blog.darkwood.com/article/knotwild-the-next-adventure-creating-an-independent-adventure-with-godot-and-ai)
-- [🤖 Darkwood Watch - 2026-12-08](https://blog.darkwood.com/article/darkwood-watch-2026-12-08)
-- [⭐ Darkwood Daily — When the Numbers Add Up](https://blog.darkwood.com/article/darkwood-daily-when-the-numbers-add-up)
-- [📈 Darkwood Investment Watch - 2026-12-07](https://blog.darkwood.com/article/darkwood-investment-watch-2026-12-07)
+- [🎄 Darkwood Adventofcode #09 — One Circuit for Every Stop](https://blog.darkwood.com/article/darkwood-adventofcode-09-one-circuit-for-every-stop)
+- [🤖 Darkwood Watch - 2026-12-09](https://blog.darkwood.com/article/darkwood-watch-2026-12-09)
+- [⭐ Darkwood Daily — The Water in Snow](https://blog.darkwood.com/article/darkwood-daily-the-water-in-snow)
+- [📈 Darkwood Investment Watch - 2026-12-08](https://blog.darkwood.com/article/darkwood-investment-watch-2026-12-08)
+- [💫 From Bluesky: Jour #4: Avant le premier test, mon agent écrit une spécification](https://blog.darkwood.com/article/from-bluesky-jour-4-avant-le-premier-test-mon-agent-ecrit-une-specification)
 <!-- BLOG-POST-LIST:END -->
 
 ## :link: Links
