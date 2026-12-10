@@ -14,11 +14,11 @@ Type this command `make generate-gif` to generate [assets/github.gif](assets/git
 ## :memo: Blog
 
 <!-- BLOG-POST-LIST:START -->
-- [🎄 Darkwood Adventofcode #09 — One Circuit for Every Stop](https://blog.darkwood.com/article/darkwood-adventofcode-09-one-circuit-for-every-stop)
-- [🤖 Darkwood Watch - 2026-12-09](https://blog.darkwood.com/article/darkwood-watch-2026-12-09)
-- [⭐ Darkwood Daily — The Water in Snow](https://blog.darkwood.com/article/darkwood-daily-the-water-in-snow)
-- [📈 Darkwood Investment Watch - 2026-12-08](https://blog.darkwood.com/article/darkwood-investment-watch-2026-12-08)
-- [💫 From Bluesky: Jour #4: Avant le premier test, mon agent écrit une spécification](https://blog.darkwood.com/article/from-bluesky-jour-4-avant-le-premier-test-mon-agent-ecrit-une-specification)
+- [💫 From Hacker News: Anneal – Formal verification for Rust programs in Lean 4](https://blog.darkwood.com/article/from-hacker-news-anneal-formal-verification-for-rust-programs-in-lean-4)
+- [💫 From arXiv: Conformal Uncertainty Calibration for 3D Gaussian Splatting](https://blog.darkwood.com/article/from-arxiv-conformal-uncertainty-calibration-for-3d-gaussian-splatting)
+- [💫 Spotted on GitHub: helm/helm: Helm v4.3.3](https://blog.darkwood.com/article/spotted-on-github-helm-helm-helm-v4-3-3)
+- [💫 Bonzai Creator - Niokoz](https://blog.darkwood.com/article/bonzai-creator-niokoz-7)
+- [💫 From YouTube: The End of &quot;Set &amp; Forget&quot; Security - Computerphile](https://blog.darkwood.com/article/from-youtube-the-end-of-set-forget-security-computerphile)
 <!-- BLOG-POST-LIST:END -->
 
 ## :link: Links
