@@ -14,11 +14,11 @@ Type this command `make generate-gif` to generate [assets/github.gif](assets/git
 ## :memo: Blog
 
 <!-- BLOG-POST-LIST:START -->
-- [💫 From Hacker News: Anneal – Formal verification for Rust programs in Lean 4](https://blog.darkwood.com/article/from-hacker-news-anneal-formal-verification-for-rust-programs-in-lean-4)
-- [💫 From arXiv: Conformal Uncertainty Calibration for 3D Gaussian Splatting](https://blog.darkwood.com/article/from-arxiv-conformal-uncertainty-calibration-for-3d-gaussian-splatting)
-- [💫 Spotted on GitHub: helm/helm: Helm v4.3.3](https://blog.darkwood.com/article/spotted-on-github-helm-helm-helm-v4-3-3)
-- [💫 Bonzai Creator - Niokoz](https://blog.darkwood.com/article/bonzai-creator-niokoz-7)
-- [💫 From YouTube: The End of &quot;Set &amp; Forget&quot; Security - Computerphile](https://blog.darkwood.com/article/from-youtube-the-end-of-set-forget-security-computerphile)
+- [💫 From Hacker News: US govt and frontier AI labs plotting to quickly kill off open-weight AI models](https://blog.darkwood.com/article/from-hacker-news-us-govt-and-frontier-ai-labs-plotting-to-quickly-kill-off-open-weight-ai-models)
+- [💫 From arXiv: A reliable AI-powered Kaplan-Meier estimator](https://blog.darkwood.com/article/from-arxiv-a-reliable-ai-powered-kaplan-meier-estimator)
+- [💫 Spotted on GitHub: roadrunner-server/roadrunner v3.4.0](https://blog.darkwood.com/article/spotted-on-github-roadrunner-server-roadrunner-v3-4-0)
+- [🎄 Darkwood Adventofcode #11 — Tracing Warehouse Rules Backwards](https://blog.darkwood.com/article/darkwood-adventofcode-11-tracing-warehouse-rules-backwards)
+- [💫 From YouTube: Sentry Application Metrics: Best Practices and Use Cases](https://blog.darkwood.com/article/from-youtube-sentry-application-metrics-best-practices-and-use-cases)
 <!-- BLOG-POST-LIST:END -->
 
 ## :link: Links
