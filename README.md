@@ -61,7 +61,7 @@ Type this command `make generate-gif` to generate [assets/github.gif](assets/git
   <a href="https://speakerdeck.com/matyo91"><img src="https://img.icons8.com/windows/96/speaker-deck.png" alt="speakerdeck"/></a>
   <a href="https://www.chess.com/member/matyo91"><img src="https://img.icons8.com/color/96/knight.png" alt="chess"/></a>
   <a href="mailto:@matyo91:matrix.org"><img src="https://img.icons8.com/ios/96/matrix-logo.png" alt="matrix"/></a>
-  <a href="https://matyo91.newgrounds.com"><img src="https://img.ngfiles.com/misc/tank_logo_medium.gif" alt="Newgrounds" width="96" height="96" /></a>
+  <a href="https://matyo91.newgrounds.com"><img src="./assets/newgrounds.png" alt="Newgrounds" /></a>
   <a href="https://www.goodreads.com/matyo91"><img src="https://img.icons8.com/ios-glyphs/96/goodreads.png" alt="Goodreads" /></a>
   <a href="https://cursor.com/@matyo91"><img src="https://img.icons8.com/color/96/cursor-ai.png" alt="cursor"/></a>
 </p>
