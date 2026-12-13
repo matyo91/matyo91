@@ -14,11 +14,11 @@ Type this command `make generate-gif` to generate [assets/github.gif](assets/git
 ## :memo: Blog
 
 <!-- BLOG-POST-LIST:START -->
-- [💫 From Hacker News: Ask HN: Technical books for learning AI?](https://blog.darkwood.com/article/from-hacker-news-ask-hn-technical-books-for-learning-ai)
-- [📅 Darkwood in 2026, from early experiments to playable projects](https://blog.darkwood.com/article/darkwood-in-2026-from-early-experiments-to-playable-projects)
-- [🎄 Darkwood Adventofcode #12 — The Shortest Path, Door by Door](https://blog.darkwood.com/article/darkwood-adventofcode-12-the-shortest-path-door-by-door)
-- [💫 From arXiv: SoPhy: Physically Plausible Video Generation via Self-Distillation](https://blog.darkwood.com/article/from-arxiv-sophy-physically-plausible-video-generation-via-self-distillation)
-- [💫 Spotted on GitHub: ollama/ollama v0.40.22](https://blog.darkwood.com/article/spotted-on-github-ollama-ollama-v0-40-22)
+- [⭐ Darkwood Daily — Before retrying, look for the receipt](https://blog.darkwood.com/article/darkwood-daily-before-retrying-look-for-the-receipt)
+- [💫 From arXiv: MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search](https://blog.darkwood.com/article/from-arxiv-mi-mmsearch-multi-image-vision-centric-benchmark-for-multimodal-agentic-search)
+- [🎄 Darkwood Adventofcode #13 — Publishing Without Duplicates](https://blog.darkwood.com/article/darkwood-adventofcode-13-publishing-without-duplicates)
+- [💫 Spotted on GitHub: api-platform/core: v4.3.23](https://blog.darkwood.com/article/spotted-on-github-api-platform-core-v4-3-23)
+- [💫 From YouTube: GPT-6.3 Astra at work](https://blog.darkwood.com/article/from-youtube-gpt-6-3-astra-at-work)
 <!-- BLOG-POST-LIST:END -->
 
 ## :link: Links
