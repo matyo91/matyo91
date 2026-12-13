@@ -58,6 +58,7 @@ Type this command `make generate-gif` to generate [assets/github.gif](assets/git
   <a href="https://dev.to/matyo91"><img src="https://img.icons8.com/windows/96/dev.png" alt="devto"/></a>
   <a href="https://opensea.io/matyo91"><img src="https://img.icons8.com/color/96/opensea.png" alt="opensea"/></a>
   <a href="https://huggingface.co/matyo91"><img src="https://img.icons8.com/emoji/96/hugging-face.png" alt="huggingface"/></a>
+  <a href="https://chatgpt.com/u/matyo91"><img src="https://img.icons8.com/color/96/chatgpt.png" alt="ChatGPT"/></a>
   <a href="https://speakerdeck.com/matyo91"><img src="https://img.icons8.com/windows/96/speaker-deck.png" alt="speakerdeck"/></a>
   <a href="https://www.chess.com/member/matyo91"><img src="https://img.icons8.com/color/96/knight.png" alt="chess"/></a>
   <a href="mailto:@matyo91:matrix.org"><img src="https://img.icons8.com/ios/96/matrix-logo.png" alt="matrix"/></a>
