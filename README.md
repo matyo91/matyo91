@@ -14,11 +14,11 @@ Type this command `make generate-gif` to generate [assets/github.gif](assets/git
 ## :memo: Blog
 
 <!-- BLOG-POST-LIST:START -->
-- [⭐ Darkwood Daily — Before retrying, look for the receipt](https://blog.darkwood.com/article/darkwood-daily-before-retrying-look-for-the-receipt)
-- [💫 From arXiv: MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search](https://blog.darkwood.com/article/from-arxiv-mi-mmsearch-multi-image-vision-centric-benchmark-for-multimodal-agentic-search)
-- [🎄 Darkwood Adventofcode #13 — Publishing Without Duplicates](https://blog.darkwood.com/article/darkwood-adventofcode-13-publishing-without-duplicates)
-- [💫 Spotted on GitHub: api-platform/core: v4.3.23](https://blog.darkwood.com/article/spotted-on-github-api-platform-core-v4-3-23)
-- [💫 From YouTube: GPT-6.3 Astra at work](https://blog.darkwood.com/article/from-youtube-gpt-6-3-astra-at-work)
+- [💫 From Hacker News: Seagate has sold out all of next years HDD supply, raising prices to test demand](https://blog.darkwood.com/article/from-hacker-news-seagate-has-sold-out-all-of-next-years-hdd-supply-raising-prices-to-test-demand)
+- [💫 From arXiv: SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images](https://blog.darkwood.com/article/from-arxiv-schetch-benchmarking-vlms-for-verifiable-pcb-schematic-reconstruction-from-images)
+- [💫 Spotted on GitHub: godotengine/godot: 4.8-stable](https://blog.darkwood.com/article/spotted-on-github-godotengine-godot-4-8-stable)
+- [💫 From YouTube: Teaching AI models &quot;taste&quot;: Ahmad Awais on The GitHub Podcast](https://blog.darkwood.com/article/from-youtube-teaching-ai-models-taste-ahmad-awais-on-the-github-podcast)
+- [💫 Bonzai Creator - Continuum*](https://blog.darkwood.com/article/bonzai-creator-continuum)
 <!-- BLOG-POST-LIST:END -->
 
 ## :link: Links
