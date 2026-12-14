@@ -3,4 +3,4 @@
 This repository is a read-only distribution mirror. Development, issues, and pull requests belong in the [canonical Darkwood monorepo](https://github.com/darkwood-com/darkwood/tree/main/library/matyo91).
 
 Canonical source: `library/matyo91`<br>
-Canonical revision: `356a8a083657c73c59844296023d0b6d73d9804e`
+Canonical revision: `10605127e2e0541821891f841a556e45f1e19e4b`
