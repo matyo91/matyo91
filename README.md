@@ -14,11 +14,11 @@ Type this command `make generate-gif` to generate [assets/github.gif](assets/git
 ## :memo: Blog
 
 <!-- BLOG-POST-LIST:START -->
-- [💫 From Hacker News: Seagate has sold out all of next years HDD supply, raising prices to test demand](https://blog.darkwood.com/article/from-hacker-news-seagate-has-sold-out-all-of-next-years-hdd-supply-raising-prices-to-test-demand)
-- [💫 From arXiv: SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images](https://blog.darkwood.com/article/from-arxiv-schetch-benchmarking-vlms-for-verifiable-pcb-schematic-reconstruction-from-images)
-- [💫 Spotted on GitHub: godotengine/godot: 4.8-stable](https://blog.darkwood.com/article/spotted-on-github-godotengine-godot-4-8-stable)
-- [💫 From YouTube: Teaching AI models &quot;taste&quot;: Ahmad Awais on The GitHub Podcast](https://blog.darkwood.com/article/from-youtube-teaching-ai-models-taste-ahmad-awais-on-the-github-podcast)
-- [💫 Bonzai Creator - Continuum*](https://blog.darkwood.com/article/bonzai-creator-continuum)
+- [⚔️ Darkwaar Tactical Watch - 2026-12-15](https://blog.darkwood.com/article/darkwaar-tactical-watch-2026-12-15)
+- [📈 Darkwood Investment Watch - 2026-12-15](https://blog.darkwood.com/article/darkwood-investment-watch-2026-12-15)
+- [💫 From Mastodon: Testing PHP’s Portability Before a Rewrite](https://blog.darkwood.com/article/from-mastodon-testing-php-s-portability-before-a-rewrite)
+- [💫 From Bluesky: Martin Fowler’s Fragments on AI and Human Needs](https://blog.darkwood.com/article/from-bluesky-martin-fowler-s-fragments-on-ai-and-human-needs)
+- [🎄 Darkwood Adventofcode #15 — Who Gets the Morning Slot?](https://blog.darkwood.com/article/darkwood-adventofcode-15-who-gets-the-morning-slot)
 <!-- BLOG-POST-LIST:END -->
 
 ## :link: Links
