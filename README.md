@@ -14,11 +14,11 @@ Type this command `make generate-gif` to generate [assets/github.gif](assets/git
 ## :memo: Blog
 
 <!-- BLOG-POST-LIST:START -->
-- [⚔️ Darkwaar Tactical Watch - 2026-12-15](https://blog.darkwood.com/article/darkwaar-tactical-watch-2026-12-15)
-- [📈 Darkwood Investment Watch - 2026-12-15](https://blog.darkwood.com/article/darkwood-investment-watch-2026-12-15)
-- [💫 From Mastodon: Testing PHP’s Portability Before a Rewrite](https://blog.darkwood.com/article/from-mastodon-testing-php-s-portability-before-a-rewrite)
-- [💫 From Bluesky: Martin Fowler’s Fragments on AI and Human Needs](https://blog.darkwood.com/article/from-bluesky-martin-fowler-s-fragments-on-ai-and-human-needs)
-- [🎄 Darkwood Adventofcode #15 — Who Gets the Morning Slot?](https://blog.darkwood.com/article/darkwood-adventofcode-15-who-gets-the-morning-slot)
+- [💫 From arXiv: BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget](https://blog.darkwood.com/article/from-arxiv-bandit-pruning-frozen-diffusion-transformers-once-for-any-budget)
+- [💫 Spotted on GitHub: PHPUnit 12.5.50](https://blog.darkwood.com/article/spotted-on-github-phpunit-12-5-50)
+- [💫 From YouTube: How to Build a QA Testing Agent with LangSmith Managed Agents](https://blog.darkwood.com/article/from-youtube-how-to-build-a-qa-testing-agent-with-langsmith-managed-agents)
+- [💫 Bonzai Creator - Intiméa Studio](https://blog.darkwood.com/article/bonzai-creator-intimea-studio-10)
+- [🤖 Darkwood Watch - 2026-12-16](https://blog.darkwood.com/article/darkwood-watch-2026-12-16)
 <!-- BLOG-POST-LIST:END -->
 
 ## :link: Links
