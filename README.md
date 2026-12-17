@@ -14,11 +14,11 @@ Type this command `make generate-gif` to generate [assets/github.gif](assets/git
 ## :memo: Blog
 
 <!-- BLOG-POST-LIST:START -->
-- [💫 From arXiv: BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget](https://blog.darkwood.com/article/from-arxiv-bandit-pruning-frozen-diffusion-transformers-once-for-any-budget)
-- [💫 Spotted on GitHub: PHPUnit 12.5.50](https://blog.darkwood.com/article/spotted-on-github-phpunit-12-5-50)
-- [💫 From YouTube: How to Build a QA Testing Agent with LangSmith Managed Agents](https://blog.darkwood.com/article/from-youtube-how-to-build-a-qa-testing-agent-with-langsmith-managed-agents)
-- [💫 Bonzai Creator - Intiméa Studio](https://blog.darkwood.com/article/bonzai-creator-intimea-studio-10)
-- [🤖 Darkwood Watch - 2026-12-16](https://blog.darkwood.com/article/darkwood-watch-2026-12-16)
+- [🤖 Darkwood Watch - 2026-12-17](https://blog.darkwood.com/article/darkwood-watch-2026-12-17)
+- [⭐ Darkwood Daily — How much does a successful task cost?](https://blog.darkwood.com/article/darkwood-daily-how-much-does-a-successful-task-cost)
+- [🎧 DJ Matyo Selection - 2026-12-16](https://blog.darkwood.com/article/dj-matyo-selection-2026-12-16)
+- [⚔️ Darkwaar Tactical Watch - 2026-12-16](https://blog.darkwood.com/article/darkwaar-tactical-watch-2026-12-16)
+- [📈 Darkwood Investment Watch - 2026-12-16](https://blog.darkwood.com/article/darkwood-investment-watch-2026-12-16)
 <!-- BLOG-POST-LIST:END -->
 
 ## :link: Links
