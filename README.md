@@ -14,11 +14,11 @@ Type this command `make generate-gif` to generate [assets/github.gif](assets/git
 ## :memo: Blog
 
 <!-- BLOG-POST-LIST:START -->
-- [🤖 Darkwood Watch - 2026-12-18](https://blog.darkwood.com/article/darkwood-watch-2026-12-18)
-- [⭐ Darkwood Daily — Does reading an instruction give you permission to act?](https://blog.darkwood.com/article/darkwood-daily-does-reading-an-instruction-give-you-permission-to-act)
-- [🎧 DJ Matyo Selection - 2026-12-17](https://blog.darkwood.com/article/dj-matyo-selection-2026-12-17)
-- [⚔️ Darkwaar Tactical Watch – 2026-12-17](https://blog.darkwood.com/article/darkwaar-tactical-watch-2026-12-17)
-- [📈 Darkwood Investment Watch - 2026-12-17](https://blog.darkwood.com/article/darkwood-investment-watch-2026-12-17)
+- [⭐ Darkwood Daily — How many notes does it take to recognise a birdsong?](https://blog.darkwood.com/article/darkwood-daily-how-many-notes-does-it-take-to-recognise-a-birdsong)
+- [⚔️ Darkwaar Tactical Watch - 2026-12-18](https://blog.darkwood.com/article/darkwaar-tactical-watch-2026-12-18)
+- [📈 Darkwood Investment Watch - 2026-12-18](https://blog.darkwood.com/article/darkwood-investment-watch-2026-12-18)
+- [💫 From Mastodon: PHP Upgrade Readiness and Testable Design](https://blog.darkwood.com/article/from-mastodon-php-upgrade-readiness-and-testable-design)
+- [💫 From Hacker News: 1Password autofill leaked name, email and partial card numbers](https://blog.darkwood.com/article/from-hacker-news-1password-autofill-leaked-name-email-and-partial-card-numbers)
 <!-- BLOG-POST-LIST:END -->
 
 ## :link: Links
