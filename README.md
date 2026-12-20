@@ -14,11 +14,11 @@ Type this command `make generate-gif` to generate [assets/github.gif](assets/git
 ## :memo: Blog
 
 <!-- BLOG-POST-LIST:START -->
-- [⭐ Darkwood Daily — How many notes does it take to recognise a birdsong?](https://blog.darkwood.com/article/darkwood-daily-how-many-notes-does-it-take-to-recognise-a-birdsong)
-- [⚔️ Darkwaar Tactical Watch - 2026-12-18](https://blog.darkwood.com/article/darkwaar-tactical-watch-2026-12-18)
-- [📈 Darkwood Investment Watch - 2026-12-18](https://blog.darkwood.com/article/darkwood-investment-watch-2026-12-18)
-- [💫 From Mastodon: PHP Upgrade Readiness and Testable Design](https://blog.darkwood.com/article/from-mastodon-php-upgrade-readiness-and-testable-design)
-- [💫 From Hacker News: 1Password autofill leaked name, email and partial card numbers](https://blog.darkwood.com/article/from-hacker-news-1password-autofill-leaked-name-email-and-partial-card-numbers)
+- [⭐ Darkwood Daily — Where do you cut an oversized interview?](https://blog.darkwood.com/article/darkwood-daily-where-do-you-cut-an-oversized-interview)
+- [🔄 Flow &amp; Uniflow Watch — 2026-12-19](https://blog.darkwood.com/article/flow-uniflow-watch-2026-12-19)
+- [⚔️ Darkwaar Tactical Watch - 2026-12-19](https://blog.darkwood.com/article/darkwaar-tactical-watch-2026-12-19)
+- [🚀 Darkwood v8.2.2 — What’s new across Darkwood](https://blog.darkwood.com/article/darkwood-v8-2-2-what-s-new-across-darkwood)
+- [🚀 Darkwood Portal 1.0.9 — Release history by product](https://blog.darkwood.com/article/darkwood-portal-1-0-9-release-history-by-product)
 <!-- BLOG-POST-LIST:END -->
 
 ## :link: Links
