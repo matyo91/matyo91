@@ -14,11 +14,11 @@ Type this command `make generate-gif` to generate [assets/github.gif](assets/git
 ## :memo: Blog
 
 <!-- BLOG-POST-LIST:START -->
-- [⭐ Darkwood Daily — Where do you cut an oversized interview?](https://blog.darkwood.com/article/darkwood-daily-where-do-you-cut-an-oversized-interview)
-- [🔄 Flow &amp; Uniflow Watch — 2026-12-19](https://blog.darkwood.com/article/flow-uniflow-watch-2026-12-19)
-- [⚔️ Darkwaar Tactical Watch - 2026-12-19](https://blog.darkwood.com/article/darkwaar-tactical-watch-2026-12-19)
-- [🚀 Darkwood v8.2.2 — What’s new across Darkwood](https://blog.darkwood.com/article/darkwood-v8-2-2-what-s-new-across-darkwood)
-- [🚀 Darkwood Portal 1.0.9 — Release history by product](https://blog.darkwood.com/article/darkwood-portal-1-0-9-release-history-by-product)
+- [🤖 Darkwood Watch - 2026-12-21](https://blog.darkwood.com/article/darkwood-watch-2026-12-21)
+- [⭐ Darkwood Daily — Zero failures, but how many tests ran?](https://blog.darkwood.com/article/darkwood-daily-zero-failures-but-how-many-tests-ran)
+- [🎧 DJ Matyo Selection - 2026-12-20](https://blog.darkwood.com/article/dj-matyo-selection-2026-12-20)
+- [⚔️ Darkwaar Tactical Watch - 2026-12-20](https://blog.darkwood.com/article/darkwaar-tactical-watch-2026-12-20)
+- [🧠 Code has become cheap. But who checks what AI builds?](https://blog.darkwood.com/article/code-has-become-cheap-but-who-checks-what-ai-builds)
 <!-- BLOG-POST-LIST:END -->
 
 ## :link: Links
