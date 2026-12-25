@@ -14,11 +14,11 @@ Type this command `make generate-gif` to generate [assets/github.gif](assets/git
 ## :memo: Blog
 
 <!-- BLOG-POST-LIST:START -->
-- [🤖 Darkwood Watch - 2026-12-24](https://blog.darkwood.com/article/darkwood-watch-2026-12-24)
-- [⭐ Darkwood Daily — Sheet 43 is ready. Where should the press resume?](https://blog.darkwood.com/article/darkwood-daily-sheet-43-is-ready-where-should-the-press-resume)
-- [🎧 DJ Matyo Selection - 2026-12-23](https://blog.darkwood.com/article/dj-matyo-selection-2026-12-23)
-- [⚔️ Darkwaar Tactical Watch - 2026-12-23](https://blog.darkwood.com/article/darkwaar-tactical-watch-2026-12-23)
-- [📈 Darkwood Investment Watch - 2026-12-23](https://blog.darkwood.com/article/darkwood-investment-watch-2026-12-23)
+- [🎄 Christmas at Darkwood — Light up the page](https://blog.darkwood.com/article/christmas-at-darkwood-light-up-the-page)
+- [🤖 Darkwood Watch - 2026-12-25](https://blog.darkwood.com/article/darkwood-watch-2026-12-25)
+- [⭐ Darkwood Daily — The pines turned blue. Do we repaint the sky?](https://blog.darkwood.com/article/darkwood-daily-the-pines-turned-blue-do-we-repaint-the-sky)
+- [🎧 DJ Matyo Selection - 2026-12-24](https://blog.darkwood.com/article/dj-matyo-selection-2026-12-24)
+- [⚔️ Darkwaar Tactical Watch - 2026-12-24](https://blog.darkwood.com/article/darkwaar-tactical-watch-2026-12-24)
 <!-- BLOG-POST-LIST:END -->
 
 ## :link: Links
