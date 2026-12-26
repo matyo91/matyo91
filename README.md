@@ -14,11 +14,11 @@ Type this command `make generate-gif` to generate [assets/github.gif](assets/git
 ## :memo: Blog
 
 <!-- BLOG-POST-LIST:START -->
-- [🎄 Christmas at Darkwood — Light up the page](https://blog.darkwood.com/article/christmas-at-darkwood-light-up-the-page)
-- [🤖 Darkwood Watch - 2026-12-25](https://blog.darkwood.com/article/darkwood-watch-2026-12-25)
-- [⭐ Darkwood Daily — The pines turned blue. Do we repaint the sky?](https://blog.darkwood.com/article/darkwood-daily-the-pines-turned-blue-do-we-repaint-the-sky)
-- [🎧 DJ Matyo Selection - 2026-12-24](https://blog.darkwood.com/article/dj-matyo-selection-2026-12-24)
-- [⚔️ Darkwaar Tactical Watch - 2026-12-24](https://blog.darkwood.com/article/darkwaar-tactical-watch-2026-12-24)
+- [🤖 Darkwood Watch - 2026-12-26](https://blog.darkwood.com/article/darkwood-watch-2026-12-26)
+- [⭐ Darkwood Daily — The queue is empty. Who is still waiting offshore?](https://blog.darkwood.com/article/darkwood-daily-the-queue-is-empty-who-is-still-waiting-offshore)
+- [🎧 DJ Matyo Selection - 2026-12-25](https://blog.darkwood.com/article/dj-matyo-selection-2026-12-25)
+- [📈 Darkwood Investment Watch - 2026-12-25](https://blog.darkwood.com/article/darkwood-investment-watch-2026-12-25)
+- [💫 From Hacker News: Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation](https://blog.darkwood.com/article/from-hacker-news-amazon-makes-its-pregnant-workers-hoist-haul-and-strain-in-violation)
 <!-- BLOG-POST-LIST:END -->
 
 ## :link: Links
