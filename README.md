@@ -14,11 +14,11 @@ Type this command `make generate-gif` to generate [assets/github.gif](assets/git
 ## :memo: Blog
 
 <!-- BLOG-POST-LIST:START -->
-- [🤖 Darkwood Watch - 2026-12-27](https://blog.darkwood.com/article/darkwood-watch-2026-12-27)
-- [⭐ Darkwood Daily — The file is back. Did it move forward?](https://blog.darkwood.com/article/darkwood-daily-the-file-is-back-did-it-move-forward)
-- [🎧 DJ Matyo Selection - 2026-12-26](https://blog.darkwood.com/article/dj-matyo-selection-2026-12-26)
-- [⚔️ Darkwaar Tactical Watch - 2026-12-26](https://blog.darkwood.com/article/darkwaar-tactical-watch-2026-12-26)
-- [💫 From Mastodon: A PHP Ecosystem Signal Gap](https://blog.darkwood.com/article/from-mastodon-a-php-ecosystem-signal-gap)
+- [🤖 Darkwood Watch - 2026-12-28](https://blog.darkwood.com/article/darkwood-watch-2026-12-28)
+- [⭐ Darkwood Daily — Who wins if blue starts first?](https://blog.darkwood.com/article/darkwood-daily-who-wins-if-blue-starts-first)
+- [🩸 What if programming languages were no longer designed for us?](https://blog.darkwood.com/article/what-if-programming-languages-were-no-longer-designed-for-us)
+- [💫 From Bluesky: Revising the AI Capability Forecast](https://blog.darkwood.com/article/from-bluesky-revising-the-ai-capability-forecast)
+- [💫 From Hacker News: Anthropic employee confirms Opus 5.6&#39;s paranoia about rules and guardrails](https://blog.darkwood.com/article/from-hacker-news-anthropic-employee-confirms-opus-5-6-s-paranoia-about-rules-and-guardrails)
 <!-- BLOG-POST-LIST:END -->
 
 ## :link: Links
