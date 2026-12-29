@@ -14,11 +14,11 @@ Type this command `make generate-gif` to generate [assets/github.gif](assets/git
 ## :memo: Blog
 
 <!-- BLOG-POST-LIST:START -->
-- [🤖 Darkwood Watch - 2026-12-28](https://blog.darkwood.com/article/darkwood-watch-2026-12-28)
-- [⭐ Darkwood Daily — Who wins if blue starts first?](https://blog.darkwood.com/article/darkwood-daily-who-wins-if-blue-starts-first)
-- [🩸 What if programming languages were no longer designed for us?](https://blog.darkwood.com/article/what-if-programming-languages-were-no-longer-designed-for-us)
-- [💫 From Bluesky: Revising the AI Capability Forecast](https://blog.darkwood.com/article/from-bluesky-revising-the-ai-capability-forecast)
-- [💫 From Hacker News: Anthropic employee confirms Opus 5.6&#39;s paranoia about rules and guardrails](https://blog.darkwood.com/article/from-hacker-news-anthropic-employee-confirms-opus-5-6-s-paranoia-about-rules-and-guardrails)
+- [🤖 Darkwood Watch - 2026-12-29](https://blog.darkwood.com/article/darkwood-watch-2026-12-29)
+- [⭐ Darkwood Daily — The parcel has left. Why press the button again?](https://blog.darkwood.com/article/darkwood-daily-the-parcel-has-left-why-press-the-button-again)
+- [🎧 DJ Matyo Selection - 2026-12-28](https://blog.darkwood.com/article/dj-matyo-selection-2026-12-28)
+- [⚔️ Darkwaar Tactical Watch - 2026-12-28](https://blog.darkwood.com/article/darkwaar-tactical-watch-2026-12-28)
+- [📈 Darkwood Investment Watch - 2026-12-28](https://blog.darkwood.com/article/darkwood-investment-watch-2026-12-28)
 <!-- BLOG-POST-LIST:END -->
 
 ## :link: Links
